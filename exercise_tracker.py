@@ -1,4 +1,4 @@
-Python
+
 
 import datetime
 import csv
@@ -95,4 +95,5 @@ while True:
         print("프로그램을 종료합니다.") # 종료 메시지 [cite: 6]
         break
     else:
+
         print("잘못된 입력입니다. 다시 선택하세요.\n") # 예외 처리 [cite: 7]
